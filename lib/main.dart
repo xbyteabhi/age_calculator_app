@@ -1,18 +1,20 @@
 import 'package:flutter/material.dart';
+import 'screens/home_screen.dart';
+import 'theme/app_theme.dart';
 
 void main() {
-  runApp(AgecalcualtorApp());
+  runApp(const AgeCalculator());
 }
 
-class AgecalcualtorApp extends StatelessWidget {
-  const AgecalcualtorApp({super.key});
+class AgeCalculator extends StatelessWidget {
+  const AgeCalculator({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: "Age Calculatator App",
-      home: Scaffold(),
+      theme: AppTheme.lightTheme,
+      home: const HomeScreen(),
     );
   }
 }
