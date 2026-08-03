@@ -14,6 +14,7 @@ class AgeCalculator extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
+      title: "Age Calculator App",
       home: const HomeScreen(),
     );
   }
