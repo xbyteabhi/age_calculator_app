@@ -4,7 +4,12 @@ import '../constants/app_colors.dart';
 import 'info_tile.dart';
 
 class InfoSection extends StatelessWidget {
-  const InfoSection({super.key});
+
+  final String nextBirthday;
+  final String bornOn;
+  final String zodiac;
+
+  const InfoSection({super.key, required this.nextBirthday, required this.bornOn, required this.zodiac});
 
   @override
   Widget build(BuildContext context) {
@@ -17,28 +22,23 @@ class InfoSection extends StatelessWidget {
         border: Border.all(color: AppColors.border),
       ),
 
-      child: const Column(
+      child:  Column(
         children: [
           InfoTile(
             icon: Icons.cake_rounded,
             title: "Next Birthday",
-            value: "125 Days",
+            value: nextBirthday,
           ),
 
           InfoTile(
             icon: Icons.calendar_today_rounded,
             title: "Born On",
-            value: "Saturday",
+            value: bornOn,
           ),
 
-          InfoTile(icon: Icons.auto_awesome, title: "Zodiac", value: "Cancer"),
+          InfoTile(icon: Icons.auto_awesome, title: "Zodiac", value: zodiac),
 
-          InfoTile(
-            icon: Icons.pets,
-            title: "Chinese Zodiac",
-            value: "Goat",
-            showDivider: false,
-          ),
+         
         ],
       ),
     );

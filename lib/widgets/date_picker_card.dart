@@ -24,7 +24,7 @@ class DatePickerCard extends StatelessWidget {
               border: Border.all(color: AppColors.border),
             ),
             child: Padding(
-              padding: const EdgeInsets.all(20),
+              padding: const EdgeInsets.all(12),
               child: Row(
                 children: [
                   Container(
@@ -39,9 +39,9 @@ class DatePickerCard extends StatelessWidget {
                       color: AppColors.primary,
                     ),
                   ),
-      
+
                   const SizedBox(width: 18),
-      
+
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -53,9 +53,9 @@ class DatePickerCard extends StatelessWidget {
                             fontSize: 14,
                           ),
                         ),
-      
+
                         const SizedBox(height: 6),
-      
+
                         Text(
                           date,
                           style: const TextStyle(
@@ -66,7 +66,7 @@ class DatePickerCard extends StatelessWidget {
                       ],
                     ),
                   ),
-      
+
                   const Icon(Icons.keyboard_arrow_down_rounded, size: 30),
                 ],
               ),

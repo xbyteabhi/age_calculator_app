@@ -19,7 +19,7 @@ class AgeCard extends StatelessWidget {
     return Container(
       width: double.infinity,
 
-      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 28),
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
 
       decoration: BoxDecoration(
         color: Colors.white,
@@ -36,7 +36,7 @@ class AgeCard extends StatelessWidget {
             style: TextStyle(color: Colors.grey.shade600, fontSize: 16),
           ),
 
-          const SizedBox(height: 28),
+          const SizedBox(height: 24),
 
           Row(
             children: [
