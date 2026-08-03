@@ -196,33 +196,33 @@ class _HomeScreenState extends State<HomeScreen> {
 
                 const SizedBox(height: 28),
 
-                Row(
-                  children: [
-                    ActionButton(
-                      icon: Icons.share_outlined,
-                      title: "Share",
-                      onPressed: () {},
-                    ),
+                // Row(
+                //   children: [
+                //     ActionButton(
+                //       icon: Icons.share_outlined,
+                //       title: "Share",
+                //       onPressed: () {},
+                //     ),
 
-                    const SizedBox(width: 12),
+                //     const SizedBox(width: 12),
 
-                    ActionButton(
-                      icon: Icons.copy_rounded,
-                      title: "Copy",
-                      onPressed: () {},
-                    ),
+                //     ActionButton(
+                //       icon: Icons.copy_rounded,
+                //       title: "Copy",
+                //       onPressed: () {},
+                //     ),
 
-                    const SizedBox(width: 12),
+                //     const SizedBox(width: 12),
 
-                    ActionButton(
-                      icon: Icons.refresh_rounded,
-                      title: "Reset",
-                      onPressed: () {},
-                    ),
-                  ],
-                ),
+                //     ActionButton(
+                //       icon: Icons.refresh_rounded,
+                //       title: "Reset",
+                //       onPressed: () {},
+                //     ),
+                //   ],
+                // ),
 
-                const SizedBox(height: 30),
+                // const SizedBox(height: 30),
               ],
             ),
           ),
