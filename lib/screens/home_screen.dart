@@ -21,7 +21,7 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   bool hasSelectedDate = false;
   // DateTime birthDate = DateTime(2002, 03, 15); //yyyy/mm/dd
-  DateTime birthDate = DateTime(2025, 08, 06); //yyyy/mm/dd
+  DateTime birthDate = DateTime(2005, 08, 26); //yyyy/mm/dd
   AgeResult? result;
   String nextBirthday = "";
   String bornOn = "";
